@@ -112,6 +112,18 @@ His words: "every hook is different, every story is different, every sleuth is d
 - This is the game's abundance law applied to the watchers (the same doctrine as the dialogue bank and the radio: a city you can walk 100 hours without meeting the same watcher twice in the same way). Production consequence: sleuths are authored as DATA SETS (identity + lines + story + style), so "different" scales without code forks — the same thousands-by-data engine as the citizen system.
 - **THE PURPOSE (Lotty, Nov 27, 2026): "to get the player's guard down."** Variation is not decoration — it is the weapon. A pattern can be defended against; endless difference cannot. The awkward friendliness, the random questions, the never-twice-the-same approach: all of it manages the player's guard downward, so that when the hand finally lands on the shoulder, it lands on a man who had stopped bracing. The doctrine serves the kidnap.
 
+## INSIDE THE PROGRAM — THE KIDNAPPED SCENE (Nov 27, 2026)
+What the kidnap loading delivers the player INTO:
+- Bag off in a place that is NOT a cell: an OKO-flavored office — screens, files, and the intelligence database terminal VISIBLE BUT LOCKED (a tease of the reward system, shown to a man who can't open it).
+- First an INTERVIEW, not torture: they know things, they ask, a single floom tone underneath — the program MEASURES the player. Then (canon) the player FIGHTS: out through the facility against snap-draw sleuth staff — exits: loading dock, roof, or the core.
+- ESCALATION LADDER: first kidnap ends in warning + release (wake on a street, hours gone). Later kidnaps are the fight. Dying inside is not a game-over: wake dumped at dawn, position and heat changed.
+- THE BRAID: the database he can't open in there is the one a dead sleuth's credentials open out here. The punishment shows the prize; the reward is how he takes it.
+
+## THE REWARD — RESOLUTIONS (Nov 27, 2026)
+- CREDENTIALS ARE TIERED by the watcher: street tier = shallow files; handler tier = deep files (OKO's wiring, Vigoney himself). Tiers give the database depth without hundreds of unique keys.
+- THE DATABASE LIVES in two places: the program facility (the deep archive) and chip-ID REGISTRY KIOSKS (shallow lookups only — public, watched, risky; an awareness tax on information itself).
+- ACHIEVEMENT NAME: still open — candidates on the table: "Eyes Open" / "The Lesson" / "I Saw You First".
+
 ## Production notes
 - Lines are TEXT first for the dialogue bank; Russian Piper synthesis at production, per the voice law (Russian only, subtitles Russian default).
 - Each sleuth keeps 3–5 personal lines + draws from the shared bank, so a voice + face + lines become one memorizable person.

@@ -31,6 +31,9 @@ His words: "don't make any women strong — they just get pepper spray every onc
 ## Escalation chain
 Harassment → can become robbery. Robbery resisted → can become violence. Violence → can become killing. Each step is a roll weighted by BOTH temperaments (hothead vs fighter escalates; calm robber vs complier ends at the demand). De-escalation is real: a robber who gets the goods leaves; a botherer whose mark fights back may back off.
 
+## THE MIRROR — GUN DOWN (Lotty, Nov 27, 2026, directed manually into the behavior-lab session)
+His words in the session: "I don't see the gun down option in reaction to fight back." The fight-back branch carries a lethal win: **GUN DOWN — the citizen guns the criminal down.** Symmetric with the adverse reaction below: resistance can end with either body on the ground, rolled on temperament + the armament matrix (an armed citizen is who guns a robber down; the both-armed standoff is where it lives). Provenance: Lotty added this by hand in the Studio session — it was not in Muse's brief.
+
 ## THE ADVERSE REACTION — GUNNED DOWN + SCAVENGED (Lotty, Nov 27, 2026)
 His words: "add one where the citizen gets gunned down as the criminals adverse reaction in case the criminal decides not to walk away and then they scavenge the citizen."
 
@@ -49,7 +52,7 @@ Intensity spread: harassment common, robbery uncommon, killing rare — severity
 ## RIVAL FACTIONS (Lotty, Nov 27, 2026)
 His words: rebel girls "hold people up — and gangs also fight with each other — rival factions."
 
-- **REBEL GIRLS HOLD PEOPLE UP.** The rebels are not decorative: the underground funds itself at gunpoint. Their hold-ups are rebel work — the instigation is ideology wearing opportunity's clothes (they take from people; who they prefer to take from is an open thread).
+- **REBEL GIRLS HOLD PEOPLE UP.** The rebels are not decorative: the underground funds itself at gunpoint. Their hold-ups are rebel work — the instigation is ideology wearing opportunity's clothes. **TARGETS RESOLVED (Nov 27): they rob THE MONEY THAT MOVES — chip runners, OKO payroll couriers, and (the bravest) mob tribute in transit, the obshchak on wheels. NEVER citizens: the underground has a code, which is why half the street quietly loves them and the database file on them is thinner than it should be.**
 - **GANGS FIGHT EACH OTHER.** Crew-on-crew violence runs in the open world WITHOUT the player: rival gangs meet, and the bother → violence chain fires between NPCs. The player can witness it, walk into it, pick a side, or rob the aftermath — the world does not wait for him.
 - **THE FRAME IS A FACTION ECOLOGY.** Kaluga's armed powers — the mob, the street gangs, the rebel girls, and the state's own hands (police / OKO's people) — are rival factions with territory, instigation functions, and grudges. Their conflicts are simulated as world behavior (worldEventBus heat, witnesses, radio talk), not scripted set pieces — under the intensity spread law: faction fights are uncommon, never stacked.
 

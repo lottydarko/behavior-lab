@@ -12,6 +12,7 @@ Staged scenes on the lab bench, actors performing short scripted beats so the ow
 - **THE SQUARE-OFF** — two rival gang members meet; crew-on-crew, no player involved.
 - **THE TAP** — a sleuth crosses the street, asks one awkward question, hand lands on the player's shoulder (the grab trigger made visible).
 - **THE SCAVENGE** (added Nov 27) — the citizen resists (spray / fight back); the criminal rolls NOT to walk away and guns the citizen down; the crew then scavenges the body — looting takes real time, pockets turned out, crew exposed at the scene while witnesses react.
+- **THE DRIVE-BY** (added Nov 27) — a car slows to match the target's pace (THE TELL), passenger leans, one ~4-second burst window, car accelerates out. Judge it on one thing: did the slow-down read? Design: behavior-framework doc, DRIVE-BYS section. (The kidnapped scene's contents — INSIDE THE PROGRAM — are also filed in the sleuth doc; Phase 2 reference.)
 Each vignette is a named bench view, replayable, day/night.
 
 ## Phase 2 — Instigation core (crimeDirector)
