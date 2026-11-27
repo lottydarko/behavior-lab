@@ -119,6 +119,9 @@ His words: "every hook is different, every story is different, every sleuth is d
 - This is the game's abundance law applied to the watchers (the same doctrine as the dialogue bank and the radio: a city you can walk 100 hours without meeting the same watcher twice in the same way). Production consequence: sleuths are authored as DATA SETS (identity + lines + story + style), so "different" scales without code forks — the same thousands-by-data engine as the citizen system.
 - **THE PURPOSE (Lotty, Nov 27, 2026): "to get the player's guard down."** Variation is not decoration — it is the weapon. A pattern can be defended against; endless difference cannot. The awkward friendliness, the random questions, the never-twice-the-same approach: all of it manages the player's guard downward, so that when the hand finally lands on the shoulder, it lands on a man who had stopped bracing. The doctrine serves the kidnap.
 
+## THE SLEUTH LOOK (Lotty, Nov 27, 2026 — told to the Studio session directly)
+**Black fedora hats and black trenchcoats.** That is the watcher silhouette. Why it does not break the secret system: in Kaluga the black trenchcoat and fedora are COMMON street dress — the corps hides inside a fashion, not outside it. The street shows the player fifty black trenchcoats a day; the silhouette alone is never the tell. Faces and behavior remain the tell — the recurring face under the brim, the man two places back, the poster read too long. (The dread still accrues to the shape over time: late-game, a fedora in a doorway is enough to change a player's route — learned, never taught.)
+
 ## INSIDE THE PROGRAM — THE KIDNAPPED SCENE (Nov 27, 2026)
 What the kidnap loading delivers the player INTO:
 - Bag off in a place that is NOT a cell: an OKO-flavored office — screens, files, and the intelligence database terminal VISIBLE BUT LOCKED (a tease of the reward system, shown to a man who can't open it).

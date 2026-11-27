@@ -21,6 +21,9 @@ The vignettes play ARMED, correctly:
 - **THE ANIMATIONS PLAY:** holster → draw → carry → aim → fire → low-ready → reload, per archetype flavor — the hold-up begins with a DRAW, the standoff breathes at low-ready, the surround's guns come up together. The gun-handling set is behavior: the draw is the tell, the holster is the all-clear.
 - Bench actors are the engine's current cast (placeholder bodies, owner's ruling); production weapon-states on the new bodies remain the agy line — this lab proves selection, grip, and animation as behavior.
 
+## THE SLEUTH LOOK (Lotty, Nov 27, 2026 — his in-session order, filed here)
+Sleuth actors wear **black fedora hats and black trenchcoats** — the watcher silhouette in every vignette (the tap, the tail, the van crew). Design note: the look is common Kaluga street dress, so the silhouette alone is never the tell; faces and behavior are.
+
 ## VIGNETTE 9 — THE TAIL (Lotty, Nov 27, 2026)
 THE FOLLOW METHODOLOGY, staged so it can be judged: a watcher trails the player figure across the bench street — cover discipline (kiosk, shelter, pillar, crowd), a cover activity at every stop (window, phone, poster), and the queue join: the player figure lines up at the bus stop and the watcher takes a place **a couple of spots back**. Then the two turns: the slow turn finds nobody; the quick turn catches the mid-blend glimpse. Design: sleuth doc, THE FOLLOW METHODOLOGY.
 
