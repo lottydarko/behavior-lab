@@ -11,6 +11,7 @@ Staged scenes on the lab bench, actors performing short scripted beats so the ow
 - **THE STANDOFF** — both sides armed; the robber weighs the mark and can back down.
 - **THE SQUARE-OFF** — two rival gang members meet; crew-on-crew, no player involved.
 - **THE TAP** — a sleuth crosses the street, asks one awkward question, hand lands on the player's shoulder (the grab trigger made visible).
+- **THE SCAVENGE** (added Nov 27) — the citizen resists (spray / fight back); the criminal rolls NOT to walk away and guns the citizen down; the crew then scavenges the body — looting takes real time, pockets turned out, crew exposed at the scene while witnesses react.
 Each vignette is a named bench view, replayable, day/night.
 
 ## Phase 2 — Instigation core (crimeDirector)

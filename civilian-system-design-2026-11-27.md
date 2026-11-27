@@ -31,6 +31,13 @@ His words: "don't make any women strong — they just get pepper spray every onc
 ## Escalation chain
 Harassment → can become robbery. Robbery resisted → can become violence. Violence → can become killing. Each step is a roll weighted by BOTH temperaments (hothead vs fighter escalates; calm robber vs complier ends at the demand). De-escalation is real: a robber who gets the goods leaves; a botherer whose mark fights back may back off.
 
+## THE ADVERSE REACTION — GUNNED DOWN + SCAVENGED (Lotty, Nov 27, 2026)
+His words: "add one where the citizen gets gunned down as the criminals adverse reaction in case the criminal decides not to walk away and then they scavenge the citizen."
+
+- When a citizen resists (fights back, sprays, draws) the criminal rolls the walk-away decision. **The adverse branch: he does NOT walk away — he guns the citizen down.** This is the escalation chain's darkest standard outcome: resistance answered with lethal force, per the temperament roll (killer-leaning and proud criminals roll it most; it is never the default — theft prefers bloodless, per the mob research).
+- **Then they SCAVENGE the citizen.** The criminals loot the body — valuables, credentials, whatever the minted identity carried. Scavenging takes TIME: they linger at the scene, exposed — the greed window in which witnesses multiply, police can arrive, and a watching sleuth's heat report gets much worse for everyone.
+- The body then persists per the death system; the scavenged state is visible (turned-out pockets, bag gone) — the street can read what happened here.
+
 ## Death and consequences
 - Citizens die for real. A minted identity (face/fabric/voice, kept for life) ends — the body persists for a while, it is not a despawn puff.
 - Witnesses react: flee, freeze, or report. Witnessed crime feeds the hidden heat via worldEventBus (existing law). Sleuths witnessing raises it more.
