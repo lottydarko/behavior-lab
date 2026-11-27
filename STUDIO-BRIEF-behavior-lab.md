@@ -1,0 +1,25 @@
+# STUDIO BRIEF — Behavior Lab (the Behavior Framework, built)
+
+You are in the behavior laboratory for the city of Kaluga. On paper, the city already knows how to be alive: citizens with temperaments, gangs with appetites, watchers with orders. This lab is where that paper becomes behavior — first as staged scenes you can watch, then as the trigger logic that fires them in a living city.
+
+The contract of record is **behavior-framework-2026-11-27.md** — read it first, with its source docs (sleuth-system-design, civilian-system-design, mob-design). Everything below serves that framework.
+
+## Phase 1 — The vignettes (bench proofs, build these first)
+Staged scenes on the lab bench, actors performing short scripted beats so the owner can judge the acting:
+- **THE HOLD-UP** — criminal approaches a citizen, weapon out, demand; citizen draws from the response set (comply / flee / freeze / fight back / pepper spray if she's carrying).
+- **THE SURROUND** — a gang pack drifts around a mark; botherer shoves; escalation one rung at a time.
+- **THE STANDOFF** — both sides armed; the robber weighs the mark and can back down.
+- **THE SQUARE-OFF** — two rival gang members meet; crew-on-crew, no player involved.
+- **THE TAP** — a sleuth crosses the street, asks one awkward question, hand lands on the player's shoulder (the grab trigger made visible).
+Each vignette is a named bench view, replayable, day/night.
+
+## Phase 2 — Instigation core (crimeDirector)
+- Implement the instigation functions as data + evaluators in crimeDirector.ts: SYSTEM (sleuths: heat + tail), OPPORTUNITY (criminals: temperament + vulnerability read), LAW (police: detection + witnessed crime), FACTION (grudges/territory between crews), REBEL (hold-ups as faction income).
+- Hidden heat on worldEventBus (never HUD), witness reporting, intensity spread law enforced (rare, never stacked).
+- Sleuth ladder wired to the tap: tail → questions → grab → kidnap-loading hook (the cutscene itself is content for later; wire the trigger and the blackout call).
+
+## Builder's Notes
+- Files you own: src/sim/crimeDirector.ts (the rewrite), src/sim/worldEventBus.ts (heat channels only).
+- REFERENCE ONLY this phase: pedestrianSystem.ts, humanCharacter.ts, sharedWeapon.ts. **Sequencing law:** pedestrianSystem is being rebuilt in parallel for the new GLB bodies — do NOT fork behavior into it here; pedestrian-side behaviors are Phase 3, after the bodies land, and will be briefed separately. Vignettes use the bench's own staging actors, not the production pedestrian system.
+- Frozen: SHARED_WEAPON_SPEC numbers, the rig interface (createRiggedHuman/applyHumanPose), bus event names already in use.
+- Proof owed: the five vignettes playable from the bench + a frame-cost line with the instigation evaluators live at the 314-agent cap + three-line report.
