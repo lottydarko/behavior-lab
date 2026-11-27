@@ -21,6 +21,9 @@ The vignettes play ARMED, correctly:
 - **THE ANIMATIONS PLAY:** holster → draw → carry → aim → fire → low-ready → reload, per archetype flavor — the hold-up begins with a DRAW, the standoff breathes at low-ready, the surround's guns come up together. The gun-handling set is behavior: the draw is the tell, the holster is the all-clear.
 - Bench actors are the engine's current cast (placeholder bodies, owner's ruling); production weapon-states on the new bodies remain the agy line — this lab proves selection, grip, and animation as behavior.
 
+## VIGNETTE 9 — THE TAIL (Lotty, Nov 27, 2026)
+THE FOLLOW METHODOLOGY, staged so it can be judged: a watcher trails the player figure across the bench street — cover discipline (kiosk, shelter, pillar, crowd), a cover activity at every stop (window, phone, poster), and the queue join: the player figure lines up at the bus stop and the watcher takes a place **a couple of spots back**. Then the two turns: the slow turn finds nobody; the quick turn catches the mid-blend glimpse. Design: sleuth doc, THE FOLLOW METHODOLOGY.
+
 ## VIGNETTE 8 — THE VAN (Lotty, Nov 27, 2026, added in-session)
 DRIVE-BY KIDNAPPING: a van matches the target's pace (the same tell as the drive-by), sliding door opens, hands pull him in, gone in ~4 seconds. Stage it twice: once on an NPC (the world teaching the mechanism) and once as the player's read — judged on whether the pace-matching van reads as danger before the door moves. Design: sleuth doc, DRIVE-BY KIDNAPPING.
 Each vignette is a named bench view, replayable, day/night.
