@@ -31,6 +31,9 @@ His words: "don't make any women strong — they just get pepper spray every onc
 ## Escalation chain
 Harassment → can become robbery. Robbery resisted → can become violence. Violence → can become killing. Each step is a roll weighted by BOTH temperaments (hothead vs fighter escalates; calm robber vs complier ends at the demand). De-escalation is real: a robber who gets the goods leaves; a botherer whose mark fights back may back off.
 
+## THE ROBBER LOOK + CAST (Lotty, Nov 27, 2026)
+**Robbers wear BLACK MASKS** — the masked silhouette is the robber read (a masked man is a robbery beginning; the street learns it). **Robbers are MALE ONLY** — no female robbers; the criminal robber class casts male models exclusively. (The rebel girls remain their own separate armed faction — they are not "robbers" in this class sense.)
+
 ## THE MIRROR — GUN DOWN (Lotty, Nov 27, 2026, directed manually into the behavior-lab session)
 His words in the session: "I don't see the gun down option in reaction to fight back." The fight-back branch carries a lethal win: **GUN DOWN — the citizen guns the criminal down.** Symmetric with the adverse reaction below: resistance can end with either body on the ground, rolled on temperament + the armament matrix (an armed citizen is who guns a robber down; the both-armed standoff is where it lives). Provenance: Lotty added this by hand in the Studio session — it was not in Muse's brief.
 

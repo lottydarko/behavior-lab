@@ -21,6 +21,9 @@ The vignettes play ARMED, correctly:
 - **THE ANIMATIONS PLAY:** holster → draw → carry → aim → fire → low-ready → reload, per archetype flavor — the hold-up begins with a DRAW, the standoff breathes at low-ready, the surround's guns come up together. The gun-handling set is behavior: the draw is the tell, the holster is the all-clear.
 - Bench actors are the engine's current cast (placeholder bodies, owner's ruling); production weapon-states on the new bodies remain the agy line — this lab proves selection, grip, and animation as behavior.
 
+## THE ROBBER LOOK + CAST (Lotty, Nov 27, 2026)
+Robbers wear **BLACK MASKS** and are **MALE ONLY** — no female robber models in any vignette or system. (Rebel girls are a separate faction, not the robber class.)
+
 ## GRAB POINTS — ROBBERS' HANDS ON ARMS (Lotty, Nov 27, 2026)
 When a robber (or sleuth, or van crew) takes hold of the player or a citizen, the grab is PHYSICAL — hands close on the ARM, at the right points:
 - **THE GRAB-POINT SET (named anchors on the arm):** WRIST (controls the hand — and any weapon in it), MID-FOREARM (the yank point for a snatch/pull), ELBOW (steering), UPPER ARM (the escort/control hold).
