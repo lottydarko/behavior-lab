@@ -24,9 +24,10 @@ The vignettes play ARMED, correctly:
 ## THE AMBUSH SNATCH — FIRST PERSON (Lotty, Nov 27, 2026 — his correction: keep it simple)
 It is simply a fast ambush, four beats, no choices, no negotiation:
 1. **THE AMBUSH** — the player never sees it coming; there is no time to expect anything.
-2. **HANDS RAISE — FOR A SECOND, AT THE LAST MINUTE** — pure instinct, the kit hands flying up as the crew is already on him.
-3. **THE HANDS ARE GRABBED** — the crew's hands close on his wrists/forearms (the GRAB POINTS set) mid-raise.
-4. **YANKED AND THROWN IN** — pulled off his feet and thrown into the van, just like it is. Blackout: kidnap loading.
+2. **ONE HAND FIRST — FOR A SECOND, AT THE LAST MINUTE** — pure instinct: ONE of the player's hands flies up as the crew is already on him. Only one — the body doesn't even finish the gesture.
+3. **THE OTHER HAND IS PULLED UP** — the second hand does NOT rise on its own: a crew hand seizes it (WRIST/MID-FOREARM, the GRAB POINTS set) and PULLS it up into place. Then the first hand is grabbed too. Both hands end up held UP BY THEIR GRIP, not by him.
+4. **DRAGGED, THEN YANKED AND THROWN IN** — a step or two of drag first (feet scrambling, hands held high by the crew's grip, the kit hands straining against their hands), then the yank: pulled off his feet and thrown into the van, just like it is. Blackout: kidnap loading.
+**HAND CHOREOGRAPHY IS THE PUNCH-UP (Lotty, Nov 27, 2026):** one hand first (his), the other pulled up (theirs), dragged, yanked. The asymmetry is what sells it — a man whose own body only got halfway through protecting him before other people's hands finished the shape.
 The whole thing takes seconds. Do NOT build a comply/run/draw decision menu into this beat — the speed IS the design: the player's hands get one second of instinct before someone else owns them.
 
 ## THE ROBBER LOOK + CAST (Lotty, Nov 27, 2026)
