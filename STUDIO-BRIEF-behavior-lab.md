@@ -41,11 +41,12 @@ When a robber (or sleuth, or van crew) takes hold of the player or a citizen, th
 
 ## FIRST-PERSON SNATCH — THE KIT HANDS (Lotty, Nov 27, 2026 — built in THIS lab, his ruling)
 The kidnaps are experienced in first person, through the player's own hands:
-- **SOURCE:** `kit-reference/hands.ts` in this repo — the gloved first-person hands Lotty built with Google Studio, knuckle/finger articulation baked in. They are the design of record for FP hands. (Its `./textures` import refers to `kit-reference/textures.ts`, also included — wire it against the kit copy, not the engine's texture module.)
+- **SOURCE:** the hands from THE WEAPONS FPS ENGINE — the gloved first-person kit hands the weapons engine drives (Lotty, Nov 27: "it should be an animation using hands from the weapons fps engine"). Copy of record in this repo: `kit-reference/hands.ts` (knuckle/finger articulation baked in; its `./textures` import refers to `kit-reference/textures.ts`, also included — wire it against the kit copy, not the engine's texture module). The snatch animations (tap, van, ambush) are authored ON these hands — no substitute hand model.
 - **JOB:** bring the kit hands into this lab's first-person view and author **THE SNATCH** as a first-person animation on them, in two versions:
   - **THE TAP SNATCH** — hands at rest → the shoulder tap lands (camera micro-jolt; hands startle up, fingers splay, then curl) → seized.
   - **THE VAN SNATCH** — hands fly to the door frame and GRIP (knuckle curl on the frame, the articulation selling the strain) → pulled free → blackout (kidnap loading).
 - **THE POINT:** the player's own hands are the last thing he controls, and they lose. The animation sells the loss of agency — no HUD, no prompt, just his hands failing.
+- **PUNCH UP THEIR HANDS TOO (Lotty, Nov 27):** the grabbers' hands get the same quality pass as the player's — fingers wrapping his wrists/forearms at the grab points, real contact, real strain (per GRAB POINTS). The shot is two hand performances meeting: his rising, theirs closing.
 - **PROOF:** both snatches playable in the lab's FP view; fingers articulate through the whole timeline; hands never clip the camera.
 
 ## THE SLEUTH LOOK (Lotty, Nov 27, 2026 — his in-session order, filed here)
