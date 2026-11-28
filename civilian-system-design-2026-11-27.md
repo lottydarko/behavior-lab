@@ -31,6 +31,9 @@ His words: "don't make any women strong — they just get pepper spray every onc
 ## Escalation chain
 Harassment → can become robbery. Robbery resisted → can become violence. Violence → can become killing. Each step is a roll weighted by BOTH temperaments (hothead vs fighter escalates; calm robber vs complier ends at the demand). De-escalation is real: a robber who gets the goods leaves; a botherer whose mark fights back may back off.
 
+## THE PLAYER AS MARK — HANDS UP (Lotty, Nov 27, 2026)
+The player is not exempt from the robbery system: OPPORTUNITY reads him like any citizen (alone, dark, flashing value, outnumbered), and the hold-up arrives with NO warning — "our player doesn't know to expect this." The demand is HANDS UP (first-person kit hands rise — the comply state). From hands-up the player chooses: comply (lose valuables, live), run (the robber's aim rolls), or draw (the draw race). The awareness law cuts both ways: careless players get robbed.
+
 ## THE ROBBER LOOK + CAST (Lotty, Nov 27, 2026)
 **Robbers wear BLACK MASKS** — the masked silhouette is the robber read (a masked man is a robbery beginning; the street learns it). **Robbers are MALE ONLY** — no female robbers; the criminal robber class casts male models exclusively. (The rebel girls remain their own separate armed faction — they are not "robbers" in this class sense.)
 
