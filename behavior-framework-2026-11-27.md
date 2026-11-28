@@ -18,13 +18,5 @@ Physical interaction belongs to the armed (enemies, sleuths, criminals) and stro
 - weapons-preview-pack/ARCHETYPE-ANIMATION-STYLES-2026-11-27.md — the four style profiles.
 - mob-design-2026-11-27.md — the family's operating system (history as OS, story as core).
 
-## DRIVE-BYS (Nov 27, 2026)
-The faction ecology going mobile — a behavior thread in all three layers:
-- INSTIGATION: FACTION (a grudge with a name on it) + OPPORTUNITY (target on foot, exposed). Never ambient noise — a drive-by always has a target: the player after crossing a crew, a rival soldier, a mob collector.
-- THE TELL: the car SLOWS TO MATCH YOUR PACE — the vehicular version of the sleuth's look-away. No hint, no marker; awareness is the defense (the core law, at 30 km/h).
-- ANATOMY: roll-up, passenger leans, one burst window (~4 s — gang sprays on the move; mob fires two aimed bursts), car accelerates out, ditches two districts over. COUNTERS: cover works; killing the driver ends it; the car RECURS (color, damage, plates) — the face-recognition game extended to vehicles.
-- CONSEQUENCE: huge witness spike, faction heat; crew-on-crew drive-bys make stray rounds live for bystanders — the player can catch someone else's war.
-- Bench proof: VIGNETTE 7 — THE DRIVE-BY, judged on one thing: did the slow-down read?
-
 ## Build order (as it stands)
 Preview proves expression (running) → agy character finish lands the bodies → agy weapons build puts guns + states on the new men → BEHAVIOR LAB wires instigation + consequence into crimeDirector/pedestrianSystem as the first crimeDirector rewrite.

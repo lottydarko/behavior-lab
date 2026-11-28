@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { DrivingEngine, TelemetrySnapshot } from './sim/DrivingEngine';
 import { METRO_STATIONS, w2m } from './sim/mapData';
+import { BehaviorLab } from './ui/BehaviorLab';
 import { CrtMenuMode, CrtMenuOverlay } from './ui/CrtMenuOverlay';
 
 const BLUEPRINT_IMAGE_URL =
@@ -34,7 +35,7 @@ function worldToPct(worldX: number, worldZ: number): { leftPct: number; topPct: 
   return bpToPct(w2m(worldX), w2m(worldZ));
 }
 
-export default function App() {
+function DrivingWorldView({ onBackToLab }: { onBackToLab: () => void }) {
   const mountRef = useRef<HTMLDivElement | null>(null);
   const engineRef = useRef<DrivingEngine | null>(null);
 
@@ -644,6 +645,15 @@ export default function App() {
         </div>
       )}
 
+      {/* TOP-RIGHT: Return to Behavior Lab */}
+      <button
+        type="button"
+        onClick={onBackToLab}
+        className="fixed top-4 right-5 z-50 px-3 py-1.5 rounded-md bg-slate-950/85 hover:bg-slate-900 border border-white/15 text-xs font-medium text-slate-200 shadow-lg backdrop-blur-sm transition-colors"
+      >
+        Behavior Lab
+      </button>
+
       {/* 3D FLOATING CRT MENU (START ON BOOT, PAUSED ON ESC) */}
       {menuMode !== null && (
         <CrtMenuOverlay
@@ -658,3 +668,22 @@ export default function App() {
     </div>
   );
 }
+
+export default function App() {
+  const [appMode, setAppMode] = useState<'lab' | 'world'>(() => {
+    if (typeof window !== 'undefined') {
+      const q = window.location.search;
+      if (q.includes('world=1') || q.includes('stillMode=1')) {
+        return 'world';
+      }
+    }
+    return 'lab';
+  });
+
+  if (appMode === 'lab') {
+    return <BehaviorLab onOpenDrivingWorld={() => setAppMode('world')} />;
+  }
+
+  return <DrivingWorldView onBackToLab={() => setAppMode('lab')} />;
+}
+
