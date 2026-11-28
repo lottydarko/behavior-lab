@@ -31,8 +31,8 @@ His words: "don't make any women strong — they just get pepper spray every onc
 ## Escalation chain
 Harassment → can become robbery. Robbery resisted → can become violence. Violence → can become killing. Each step is a roll weighted by BOTH temperaments (hothead vs fighter escalates; calm robber vs complier ends at the demand). De-escalation is real: a robber who gets the goods leaves; a botherer whose mark fights back may back off.
 
-## THE PLAYER AS MARK — HANDS UP (Lotty, Nov 27, 2026)
-The player is not exempt from the robbery system: OPPORTUNITY reads him like any citizen (alone, dark, flashing value, outnumbered), and the hold-up arrives with NO warning — "our player doesn't know to expect this." The demand is HANDS UP (first-person kit hands rise — the comply state). From hands-up the player chooses: comply (lose valuables, live), run (the robber's aim rolls), or draw (the draw race). The awareness law cuts both ways: careless players get robbed.
+## THE PLAYER AS MARK — THE AMBUSH SNATCH (Lotty, Nov 27, 2026, corrected same day)
+The player doesn't know to expect this: it is simply a FAST AMBUSH. His hands raise up for a second at the last minute — instinct — and are GRABBED (wrists/forearms, the grab-point set), and he is yanked and thrown in (the van), just like it is. Four beats, seconds long, no decision menu: ambush → raise → grabbed → thrown in. (Supersedes Muse's over-built comply/run/draw hold-up framing from earlier the same day.)
 
 ## THE ROBBER LOOK + CAST (Lotty, Nov 27, 2026)
 **Robbers wear BLACK MASKS** — the masked silhouette is the robber read (a masked man is a robbery beginning; the street learns it). **Robbers are MALE ONLY** — no female robbers; the criminal robber class casts male models exclusively. (The rebel girls remain their own separate armed faction — they are not "robbers" in this class sense.)

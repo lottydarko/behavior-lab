@@ -21,12 +21,13 @@ The vignettes play ARMED, correctly:
 - **THE ANIMATIONS PLAY:** holster → draw → carry → aim → fire → low-ready → reload, per archetype flavor — the hold-up begins with a DRAW, the standoff breathes at low-ready, the surround's guns come up together. The gun-handling set is behavior: the draw is the tell, the holster is the all-clear.
 - Bench actors are the engine's current cast (placeholder bodies, owner's ruling); production weapon-states on the new bodies remain the agy line — this lab proves selection, grip, and animation as behavior.
 
-## PLAYER HOLD-UP — HANDS UP (Lotty, Nov 27, 2026)
-The robbers take the PLAYER too — and he never sees it coming:
-- **NO EXPECTATION:** the player is a mark like anyone else (OPPORTUNITY reads him: alone, dark district, flashing value, outnumbered). No warning sting, no marker — a masked man is simply THERE, gun up. The awareness law applies to the player's own skin: careless players get robbed.
-- **THE DEMAND: HANDS UP.** In first person, the kit hands RISE — the comply state, companion to the snatch (hands up = agency surrendered; the snatch = agency taken). The hands stay up while the robbery runs.
-- **THE PLAYER'S CHOICES, made with his hands up:** comply (lose valuables, live, remember the faces), break and run (the temperament roll is now the robber's aim), or go for his own gun (the draw race — holster/draw states decide it). Every choice plays from the hands-up pose.
-- Bench proof: the hold-up vignette gets a first-person variant — masked robber, the demand, the kit hands rising.
+## THE AMBUSH SNATCH — FIRST PERSON (Lotty, Nov 27, 2026 — his correction: keep it simple)
+It is simply a fast ambush, four beats, no choices, no negotiation:
+1. **THE AMBUSH** — the player never sees it coming; there is no time to expect anything.
+2. **HANDS RAISE — FOR A SECOND, AT THE LAST MINUTE** — pure instinct, the kit hands flying up as the crew is already on him.
+3. **THE HANDS ARE GRABBED** — the crew's hands close on his wrists/forearms (the GRAB POINTS set) mid-raise.
+4. **YANKED AND THROWN IN** — pulled off his feet and thrown into the van, just like it is. Blackout: kidnap loading.
+The whole thing takes seconds. Do NOT build a comply/run/draw decision menu into this beat — the speed IS the design: the player's hands get one second of instinct before someone else owns them.
 
 ## THE ROBBER LOOK + CAST (Lotty, Nov 27, 2026)
 Robbers wear **BLACK MASKS** and are **MALE ONLY** — no female robber models in any vignette or system. (Rebel girls are a separate faction, not the robber class.)
