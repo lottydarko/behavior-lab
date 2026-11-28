@@ -21,6 +21,13 @@ The vignettes play ARMED, correctly:
 - **THE ANIMATIONS PLAY:** holster → draw → carry → aim → fire → low-ready → reload, per archetype flavor — the hold-up begins with a DRAW, the standoff breathes at low-ready, the surround's guns come up together. The gun-handling set is behavior: the draw is the tell, the holster is the all-clear.
 - Bench actors are the engine's current cast (placeholder bodies, owner's ruling); production weapon-states on the new bodies remain the agy line — this lab proves selection, grip, and animation as behavior.
 
+## GRAB POINTS — ROBBERS' HANDS ON ARMS (Lotty, Nov 27, 2026)
+When a robber (or sleuth, or van crew) takes hold of the player or a citizen, the grab is PHYSICAL — hands close on the ARM, at the right points:
+- **THE GRAB-POINT SET (named anchors on the arm):** WRIST (controls the hand — and any weapon in it), MID-FOREARM (the yank point for a snatch/pull), ELBOW (steering), UPPER ARM (the escort/control hold).
+- **THE CONTROL PATTERN:** a real taking is TWO-POINT — one hand at the wrist, one at the upper arm. That pairing is what "held" looks like; a single loose hand on a sleeve is a failed grab and fails the vignette. The van snatch = forearm/wrist yank, both crew hands committed.
+- **PUNCH UP THE ROBBERS' HANDS:** fingers wrap the arm's actual radius (curl matched to the limb, palm in contact, thumb placed), no clipping through the arm, no hovering. The grip must read at vignette distance AND in first person — in the FP snatch, the player watches the robber's hands close on his own arms; that contact is the shot.
+- Applies to: the tap/grab, the van snatch, hold-up escalations where the mark is seized, and citizen grabs in the scavenge/standoff outcomes.
+
 ## FIRST-PERSON SNATCH — THE KIT HANDS (Lotty, Nov 27, 2026 — built in THIS lab, his ruling)
 The kidnaps are experienced in first person, through the player's own hands:
 - **SOURCE:** `kit-reference/hands.ts` in this repo — the gloved first-person hands Lotty built with Google Studio, knuckle/finger articulation baked in. They are the design of record for FP hands. (Its `./textures` import refers to `kit-reference/textures.ts`, also included — wire it against the kit copy, not the engine's texture module.)
