@@ -21,6 +21,15 @@ The vignettes play ARMED, correctly:
 - **THE ANIMATIONS PLAY:** holster → draw → carry → aim → fire → low-ready → reload, per archetype flavor — the hold-up begins with a DRAW, the standoff breathes at low-ready, the surround's guns come up together. The gun-handling set is behavior: the draw is the tell, the holster is the all-clear.
 - Bench actors are the engine's current cast (placeholder bodies, owner's ruling); production weapon-states on the new bodies remain the agy line — this lab proves selection, grip, and animation as behavior.
 
+## FIRST-PERSON SNATCH — THE KIT HANDS (Lotty, Nov 27, 2026 — built in THIS lab, his ruling)
+The kidnaps are experienced in first person, through the player's own hands:
+- **SOURCE:** `kit-reference/hands.ts` in this repo — the gloved first-person hands Lotty built with Google Studio, knuckle/finger articulation baked in. They are the design of record for FP hands. (Its `./textures` import refers to `kit-reference/textures.ts`, also included — wire it against the kit copy, not the engine's texture module.)
+- **JOB:** bring the kit hands into this lab's first-person view and author **THE SNATCH** as a first-person animation on them, in two versions:
+  - **THE TAP SNATCH** — hands at rest → the shoulder tap lands (camera micro-jolt; hands startle up, fingers splay, then curl) → seized.
+  - **THE VAN SNATCH** — hands fly to the door frame and GRIP (knuckle curl on the frame, the articulation selling the strain) → pulled free → blackout (kidnap loading).
+- **THE POINT:** the player's own hands are the last thing he controls, and they lose. The animation sells the loss of agency — no HUD, no prompt, just his hands failing.
+- **PROOF:** both snatches playable in the lab's FP view; fingers articulate through the whole timeline; hands never clip the camera.
+
 ## THE SLEUTH LOOK (Lotty, Nov 27, 2026 — his in-session order, filed here)
 Sleuth actors wear **black fedora hats and black trenchcoats** — the watcher silhouette in every vignette (the tap, the tail, the van crew). Design note: the look is common Kaluga street dress, so the silhouette alone is never the tell; faces and behavior are.
 
